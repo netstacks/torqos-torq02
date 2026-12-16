@@ -1,0 +1,29 @@
+{
+  "interfaces": {
+    "ens33": {
+      "ipv4": {
+        "addresses": [
+          {
+            "address": "135.148.132.33",
+            "prefixLength": 32
+          }
+        ],
+        "routes": [
+          {
+            "address": "147.135.14.254",
+            "prefixLength": 32
+          },
+          {
+            "address": "0.0.0.0",
+            "prefixLength": 0,
+            "via": "147.135.14.254"
+          }
+        ]
+      }
+    }
+  },
+  "nameservers": [
+    "1.1.1.1",
+    "8.8.8.8"
+  ]
+}
