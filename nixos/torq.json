@@ -1,4 +1,7 @@
 {
+  "remote": {
+    "url": "git@github.com:netstacks/torqos-torq02.git"
+  },
   "unfree": {
     "packages": [
       "claude-code"
