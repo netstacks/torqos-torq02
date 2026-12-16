@@ -1,0 +1,15 @@
+diff --git a/nixos/users.json b/nixos/users.json
+new file mode 100644
+index 0000000..d4b6947
+--- /dev/null
++++ b/nixos/users.json
+@@ -0,0 +1,9 @@
++{
++  "users": {
++    "cwdavis": {
++      "extraGroups": [
++        "docker"
++      ]
++    }
++  }
++}

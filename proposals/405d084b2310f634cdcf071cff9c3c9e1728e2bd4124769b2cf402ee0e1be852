@@ -1,0 +1,20 @@
+diff --git a/nixos/networking.json b/nixos/networking.json
+index 437500a..0192564 100644
+--- a/nixos/networking.json
++++ b/nixos/networking.json
+@@ -10,13 +10,13 @@
+         ],
+         "routes": [
+           {
+-            "address": "147.135.14.254",
++            "address": "147.135.15.254",
+             "prefixLength": 32
+           },
+           {
+             "address": "0.0.0.0",
+             "prefixLength": 0,
+-            "via": "147.135.14.254"
++            "via": "147.135.15.254"
+           }
+         ]
+       }

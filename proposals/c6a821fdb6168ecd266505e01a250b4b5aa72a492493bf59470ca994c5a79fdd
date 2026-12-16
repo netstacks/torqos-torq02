@@ -1,0 +1,31 @@
+diff --git a/nixos/networking.json b/nixos/networking.json
+index 437500a..0192564 100644
+--- a/nixos/networking.json
++++ b/nixos/networking.json
+@@ -10,13 +10,13 @@
+         ],
+         "routes": [
+           {
+-            "address": "147.135.14.254",
++            "address": "147.135.15.254",
+             "prefixLength": 32
+           },
+           {
+             "address": "0.0.0.0",
+             "prefixLength": 0,
+-            "via": "147.135.14.254"
++            "via": "147.135.15.254"
+           }
+         ]
+       }
+diff --git a/nixos/programs.json b/nixos/programs.json
+new file mode 100644
+index 0000000..2517417
+--- /dev/null
++++ b/nixos/programs.json
+@@ -0,0 +1,5 @@
++{
++  "nix-ld": {
++    "enable": true
++  }
++}

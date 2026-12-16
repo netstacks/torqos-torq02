@@ -1,0 +1,10 @@
+--- a/users/cwdavis/packages.json
++++ b/users/cwdavis/packages.json
+@@ -4,6 +4,7 @@
+   "docker",
+   "fping",
+   "ghostty",
++  "hping",
+   "htop",
+   "mtr",
+   "nano",

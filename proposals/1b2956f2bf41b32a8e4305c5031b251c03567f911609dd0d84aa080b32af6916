@@ -1,0 +1,12 @@
+diff --git a/users/cwdavis/packages.json b/users/cwdavis/packages.json
+index 4305e9a..cbd24ca 100644
+--- a/users/cwdavis/packages.json
++++ b/users/cwdavis/packages.json
+@@ -4,6 +4,7 @@
+   "docker",
+   "fping",
+   "ghostty",
++  "hping",
+   "htop",
+   "mtr",
+   "nano",

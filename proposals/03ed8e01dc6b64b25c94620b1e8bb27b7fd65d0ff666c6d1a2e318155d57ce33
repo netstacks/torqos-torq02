@@ -1,0 +1,12 @@
+--- /dev/null
++++ b/nixos/users.json
+@@ -0,0 +1,9 @@
++{
++  "users": {
++    "cwdavis": {
++      "extraGroups": [
++        "docker"
++      ]
++    }
++  }
++}

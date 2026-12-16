@@ -1,0 +1,12 @@
+diff --git a/nixos/torq.json b/nixos/torq.json
+index dbf6d55..7de9003 100644
+--- a/nixos/torq.json
++++ b/nixos/torq.json
+@@ -1,4 +1,7 @@
+ {
++  "remote": {
++    "url": "git@github.com:netstacks/torqos-torq02.git"
++  },
+   "unfree": {
+     "packages": [
+       "claude-code"
