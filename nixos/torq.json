@@ -1,3 +1,8 @@
 {
+  "unfree": {
+    "packages": [
+      "claude-code"
+    ]
+  },
   "user": "cwdavis"
 }
